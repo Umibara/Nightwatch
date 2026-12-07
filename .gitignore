@@ -1,0 +1,12 @@
+# 构建产物
+bin/
+obj/
+
+# 编辑器与用户配置
+.vs/
+*.user
+*.suo
+
+# 运行时生成的存档与截图
+save.json
+shots/
